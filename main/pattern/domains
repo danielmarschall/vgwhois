@@ -855,7 +855,8 @@
 
 #:whois|whois.uprr.pr
 #:whois|whois.nic.pr
-:whois|whois.afilias-srs.net
+#:whois|whois.afilias-srs.net
+:whois|whois.identitydigital.services
 \.pr$
 
 #:whois|whois.pnina.ps
@@ -5660,8 +5661,7 @@
 :whois|whois.nic.health
 \.health$
 
-#:whois|whois.afilias-srs.net
-:whois|whois.nic.helsinki
+:notice||Disallocated by IANA
 \.helsinki$
 
 :whois|whois.nic.lanxess
@@ -5862,7 +5862,7 @@
 :whois|whois.nic.sina
 \.sina$
 
-:whois|whois.teleinfo.cn
+:notice||Disallocated by IANA
 \.xihuan$
 
 :whois|whois.teleinfo.cn
