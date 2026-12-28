@@ -1,4 +1,4 @@
-#: version 20261005
+#: version 20261228
 # Domains
 # This file can be updated by running "vgwhois-pattern-update", but it does only ADD new "New gTLDs".
 
@@ -105,7 +105,8 @@
 \.bb$
 
 #:cgi|https://www.registry.com.bd/whois.php?dName=~1~&Submit=Lookup+
-:program|$vgwhois$/subprograms/bd
+#:program|$vgwhois$/subprograms/bd
+:whois|whois.btcl.net.bd
 (.*)\.bd$
 
 :whois|whois.dns.be
@@ -408,7 +409,8 @@
 #:notice||Homepage http://www.nplus.gf/
 #:cgipost|https://www.dom-enic.com/whois.html|domain=~namewotld~&extension=~tld~&Submit=Soumettre
 #:notice||URL for registration services: https://www.dom-enic.com
-:whois|whois.mediaserv.net
+#:whois|whois.mediaserv.net
+:whois|whois.nic.gf
 \.gf$
 
 #:whois|whois.isles.net
@@ -710,7 +712,8 @@
 #:notice||Homepage http://www.nic.mq/
 #:cgipost|https://www.dom-enic.com/whois.html|domain=~namewotld~&extension=~tld~&Submit=Soumettre
 #:notice||URL for registration services: https://www.dom-enic.com
-:whois|whois.mediaserv.net
+#:whois|whois.mediaserv.net
+:whois|whois.nic.mq
 \.mq$
 
 :whois|whois.nic.mr
